@@ -1,0 +1,14 @@
+# C2G 结构化课程定义（由 freeze-course-content.mjs 生成，v1.0 冻结）
+id: C2G
+title: "参数高尔夫 —— 极限约束下的语言模型训练"
+difficulty: 
+brief: "参数高尔夫：在固定模型与预算下，通过系统化调参把成绩打到目标线并说明为什么有效。"
+objective:
+  - "在预算内达成目标分数并有记录"
+  - "形成可解释的调参方法论"
+  - "掌握对照实验与边际提升策略"
+  - "复盘每个策略的贡献"
+deliverables_pattern: "*方案草案*,*方案设计*,*AI日志*,*AAR*"
+deadline: 2026-12-31T23:59
+platform_challenge_id: ch-20260717031359-b8wyg0
+source_md: CHALLENGE.md

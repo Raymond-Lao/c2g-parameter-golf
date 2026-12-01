@@ -1,0 +1,37 @@
+{
+  "_data_disclaimer": "本人未租 GPU 实跑。本文件 val_bpb 等数字取自 OpenAI 官方公开记录 materials/parameter-golf-main.zip 内 records/track_10min_16mb/2026-03-17_NaiveBaseline/submission.json，作为可核验的参照基线，非本人实测成绩。本人方案(SP8192 单点)为设计稿，不代表官方成绩。",
+  "_my_plan": {
+    "author": "李瑞翔 (liruixiang)",
+    "name": "C2G - SP8192 单点改进（设计稿）",
+    "target_level": "Level 2",
+    "target_val_bpb": "< 1.18",
+    "single_change": "tokenizer SP1024 -> SP8192",
+    "status": "未实跑（无 CUDA 显卡，未租卡）",
+    "planned_seeds": [1337, 42, 2026],
+    "expected_delta_vs_baseline": "-0.03 ~ -0.05（CHALLENGE.md 经验值；官方方向佐证见 ablation.md）"
+  },
+  "reference_baseline_from_openai_official_record": {
+    "author": "Baseline",
+    "github_id": "openai",
+    "name": "Naive Baseline",
+    "blurb": "SP-1024 9x512 KV4 run on pgut1 using the published Hugging Face fineweb10B_sp1024 export and the current train_gpt.py; score is the default final int8+zlib roundtrip metric under the 16,000,000-byte cap.",
+    "date": "2026-03-18T14:56:29Z",
+    "val_loss": 2.07269931,
+    "val_bpb": 1.2243657,
+    "bytes_total": 15863489,
+    "bytes_code": 47642,
+    "_source": "records/track_10min_16mb/2026-03-17_NaiveBaseline/submission.json"
+  },
+  "reference_sota_from_openai_official_record": {
+    "author": "bigbag",
+    "github_id": "bigbag",
+    "name": "SP8192 + 3-Layer Recurrence + Parallel Residuals + QK-Gain 5.25 + Legal Score-First TTT",
+    "date": "2026-04-09",
+    "track": "10min_16mb",
+    "val_bpb": 1.08100,
+    "val_bpb_std": 0.00020,
+    "seeds": [42, 314, 999],
+    "hardware": "8xH100 80GB SXM",
+    "_source": "records/track_10min_16mb/2026-04-09_SP8192_3LayerRecur_ParResid_QK525_LegalTTT/submission.json"
+  }
+}
